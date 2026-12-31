@@ -1,0 +1,43 @@
+name: Connect Four
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'drop|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      BRANCH: ${{ github.event.repository.default_branch }}
+      TITLE: ${{ github.event.issue.title }}
+      PLAYER: ${{ github.event.issue.user.login }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Play the move
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # If two people play at once, the later push is refused: replay on the new board.
+          for try in 1 2 3 4 5; do
+            git fetch -q origin "$BRANCH"
+            git reset -q --hard "origin/$BRANCH"
+            python3 scripts/connect4.py play "$TITLE" "$PLAYER" > "$RUNNER_TEMP/reply.txt"
+            git add -A play README.md
+            if git diff --cached --quiet; then ok=1; break; fi
+            git commit -qm "Connect Four: $PLAYER played"
+            if git push -q origin "HEAD:$BRANCH"; then ok=1; break; fi
+            sleep $((try * 2))
+          done
+          [ "$ok" = 1 ] || echo "The board was busy and your move wasn't saved. Please try again." > "$RUNNER_TEMP/reply.txt"
+          printf '\n\n[Back to the board](https://github.com/%s)\n' "${GH_REPO%%/*}" >> "$RUNNER_TEMP/reply.txt"
+          gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/reply.txt"
+          gh issue close "$ISSUE"

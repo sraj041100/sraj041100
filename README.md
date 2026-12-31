@@ -1,168 +1,95 @@
-<div align="center">
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=280&section=header&text=Shivam%20Raj&fontSize=70&fontColor=C9A9FF" />
+  <img src="assets/header.svg" width="100%" alt="Shivam Raj, full-stack developer: Python, SQL, C# and AI. Noida, India. A red ball bounces across the letters of the name.">
 </p>
 
-<a href="https://github.com/sraj041100">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Software+Developer;MERN+Stack+%26+.NET+Developer;AI%2FML+%2F+Computer+Vision+Enthusiast;Building+Scalable+Products;Open+to+Software+Engineering+Roles&font=Fira+Code&center=true&width=600&height=50&color=B197FC&vCenter=true&size=24&pause=1200&background=00000000" alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/MCA-Computer%20Applications-6C4AB6?style=for-the-badge&labelColor=1a1a2e&color=6C4AB6"/>
-<img src="https://img.shields.io/badge/Location-Patna,%20India-6C4AB6?style=for-the-badge&labelColor=1a1a2e&color=8B5CF6"/>
-
-<br/><br/>
-
-<a href="http://www.shivamraj.in"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://linkedin.com/in/sraj04"><img src="https://img.shields.io/badge/LinkedIn-6C4AB6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="mailto:shivamraj041100@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://github.com/sraj041100"><img src="https://img.shields.io/badge/GitHub-9333EA?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sraj041100&label=Profile%20Views&color=6c4ab6&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/sraj041100?label=Followers&style=flat-square&color=8b5cf6&labelColor=1a1a2e"/>
-<img src="https://img.shields.io/github/stars/sraj041100?label=Stars&style=flat-square&color=b197fc&labelColor=1a1a2e"/>
-
-</div>
-
-<br/>
-
----
-
-# 💫 About Me:
-
-<img align="right" width="38%" src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif"/>
-
-👋 MCA Student | Full-Stack Developer from India 🇮🇳<br>💻 MERN Stack Developer & C#/.NET Developer<br>🏥 Currently working on a Doctor Clinic Management internship at NIT Patna.<br>🌱 Learning Machine Learning, System Design, and Cloud Technologies<br>💼 Actively seeking Software Developer, Full-Stack, and .NET opportunities<br>💬 Ask me about MERN, React, Node.js, C#, SQL, and Python<br>⚡ Passionate about solving real-world problems through technology
-
-```yaml
-Role: Full-Stack Software Developer (MERN & .NET)
-Focus: AI/ML · Computer Vision · System Design · Cloud
-Currently: Interning on a Doctor Clinic Management System @ NIT Patna
-Mindset: Ship clean, secure, scalable, product-first software
-```
-
-**🟣 Open To:**
-`Software Development Engineer Roles` · `Full-Stack Engineering` · `.NET / MERN Opportunities` · `AI/ML Collaborations` · `Open Source Contributions` · `Internships`
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=cs,py,js,html,css&theme=dark"/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,html,bootstrap,tailwind&theme=dark"/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,mongodb,mysql&theme=dark"/>
-
-**Cloud, DevOps & Tooling**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,wordpress&theme=dark"/>
-
-**AI / ML**
-
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark"/>
-
-</div>
-
----
-
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=sraj041100&show_icons=true&theme=radical&hide_border=true&bg_color=0D0221&title_color=B197FC&icon_color=8B5CF6&text_color=C9C9E9&include_all_commits=true&count_private=true" width="45%"/>
-<img src="https://streak-stats.demolab.com/?user=sraj041100&theme=radical&hide_border=true&background=0D0221&ring=8B5CF6&fire=B197FC&currStreakLabel=B197FC" width="48%"/>
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sraj041100&layout=compact&theme=radical&hide_border=true&bg_color=0D0221&title_color=B197FC&text_color=C9C9E9" width="45%"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sraj041100&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=7"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sraj041100&theme=react-dark&bg_color=0D0221&color=B197FC&line=8B5CF6&point=C9A9FF&hide_border=true"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sraj041100/sraj041100/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```yaml
-Learning:
-  - Machine Learning & Deep Learning Fundamentals
-  - System Design & Distributed Architecture
-  - Cloud Technologies (AWS / Azure)
-
-Building:
-  - Doctor Clinic Management System (.NET, React, SQL Server)
-  - AI-powered accessibility tools (Computer Vision)
-
-Exploring:
-  - Scalable backend architecture patterns
-  - MLOps & model deployment pipelines
-
-Open To:
-  - Software Engineering Roles
-  - Full-Stack & .NET Opportunities
-  - AI/ML Collaboration & Open Source
-```
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="mailto:shivamraj041100@gmail.com"><img src="https://img.shields.io/badge/Gmail-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://linkedin.com/in/sraj04"><img src="https://img.shields.io/badge/LinkedIn-6C4AB6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://github.com/sraj041100"><img src="https://img.shields.io/badge/GitHub-9333EA?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="http://www.shivamraj.in"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1a2e"/></a>
-
-</div>
-
----
-
-<div align="center">
-
-*"Code is the closest thing we have to magic — write it with intention."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=150&section=footer"/>
-
-</div>
+<p align="center">
+  <a href="https://www.shivamraj.in"><img src="assets/btn-portfolio.svg" width="31%" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sraj04"><img src="assets/btn-linkedin.svg" width="31%" alt="LinkedIn"></a>
+  <a href="mailto:shivamraj041100@gmail.com"><img src="assets/btn-email.svg" width="31%" alt="Email"></a>
+</p>
+
+I'm an MCA graduate from Patna University, now in Noida. I use Python, SQL, C# and AI to build web apps and AI tools, and to work with data.
+
+I'm looking for full-stack, Python AI and data analyst roles. The Email button above comes straight to me.
+
+## Projects
+
+<p align="center">
+  <a href="https://github.com/sraj041100/opdial"><img src="assets/project-opdial.svg" width="100%" alt="OPDial: voice AI clinic receptionist in Python with Gemini, Sarvam AI and MongoDB. Working prototype."></a>
+  <a href="https://github.com/sraj041100/CGMS"><img src="assets/project-cgms.svg" width="100%" alt="CGMS: college grievance management system with a SQL Server database, in C#."></a>
+  <a href="https://github.com/sraj041100/Sign-Language-Translator"><img src="assets/project-sign.svg" width="100%" alt="Sign Language Translator: webcam hand signs to text, 10 gestures, about 89% accuracy."></a>
+  <img src="assets/project-patient.svg" width="100%" alt="Patient record and certificate system built during an internship at NIT Patna.">
+</p>
+
+<p align="center">
+  <a href="http://projects.cgms.shivamraj.in"><img src="assets/btn-cgms-demo.svg" width="48%" alt="Open the CGMS live demo"></a>
+</p>
+
+## Skills
+
+<p align="center">
+  <img src="assets/skills.svg" width="100%" alt="Skill pills tumble into a box and a red ball scatters them. The same skills are listed below.">
+</p>
+
+<table>
+  <tr><td><b>Python and AI</b></td><td>Python, LLMs, RAG, LangChain, OpenAI API, Hugging Face, Gemini, Sarvam AI</td></tr>
+  <tr><td><b>Machine learning and vision</b></td><td>TensorFlow, Keras, OpenCV, MediaPipe</td></tr>
+  <tr><td><b>Data analysis</b></td><td>SQL, Advanced Excel, Google Analytics</td></tr>
+  <tr><td><b>Databases</b></td><td>SQL Server, MySQL, MongoDB, SSMS</td></tr>
+  <tr><td><b>Programming and web</b></td><td>C#, JavaScript, HTML5, CSS3, REST APIs, Bootstrap, Tailwind, jQuery</td></tr>
+  <tr><td><b>Studied</b></td><td>Java, C, C++</td></tr>
+  <tr><td><b>Tools</b></td><td>Git, GitHub, VS Code, Visual Studio, Linux, MS Office</td></tr>
+  <tr><td><b>SEO and growth</b></td><td>Search Console, Keyword Planner, SEMrush, WordPress</td></tr>
+</table>
+
+## Play me
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="70%" alt="Arcade chase animation">
+</p>
+
+This is a real game. Click a column, press **Create** on the page that opens, and your red disc drops. A small Python bot answers in black, usually within a minute.
+
+<!-- game:start -->
+<p align="center"><b>Red to move. That's you.</b></p>
+<p align="center"><a href="https://github.com/sraj041100/sraj041100/issues/new?title=drop%7C1&amp;body=Press+the+green+Create+button.+The+bot+replies+in+about+a+minute."><img src="play/col-1-g1m0.svg" width="10%" alt="Drop in column 1"></a><a href="https://github.com/sraj041100/sraj041100/issues/new?title=drop%7C2&amp;body=Press+the+green+Create+button.+The+bot+replies+in+about+a+minute."><img src="play/col-2-g1m0.svg" width="10%" alt="Drop in column 2"></a><a href="https://github.com/sraj041100/sraj041100/issues/new?title=drop%7C3&amp;body=Press+the+green+Create+button.+The+bot+replies+in+about+a+minute."><img src="play/col-3-g1m0.svg" width="10%" alt="Drop in column 3"></a><a href="https://github.com/sraj041100/sraj041100/issues/new?title=drop%7C4&amp;body=Press+the+green+Create+button.+The+bot+replies+in+about+a+minute."><img src="play/col-4-g1m0.svg" width="10%" alt="Drop in column 4"></a><a href="https://github.com/sraj041100/sraj041100/issues/new?title=drop%7C5&amp;body=Press+the+green+Create+button.+The+bot+replies+in+about+a+minute."><img src="play/col-5-g1m0.svg" width="10%" alt="Drop in column 5"></a><a href="https://github.com/sraj041100/sraj041100/issues/new?title=drop%7C6&amp;body=Press+the+green+Create+button.+The+bot+replies+in+about+a+minute."><img src="play/col-6-g1m0.svg" width="10%" alt="Drop in column 6"></a><a href="https://github.com/sraj041100/sraj041100/issues/new?title=drop%7C7&amp;body=Press+the+green+Create+button.+The+bot+replies+in+about+a+minute."><img src="play/col-7-g1m0.svg" width="10%" alt="Drop in column 7"></a></p>
+<p align="center">Visitors 0 · Bot 0 · Draws 0<br>Last players: nobody yet, so you could be first</p>
+<!-- game:end -->
+
+## Journey
+
+<p align="center">
+  <img src="assets/journey.svg" width="100%" alt="Marketing intern at Achievers IT Solutions from 2019, BCA from St. Xavier's in 2024, MCA from Patna University, developer intern at NIT Patna in 2026, and now open to work in Noida.">
+</p>
+
+- **Software Developer Intern, NIT Patna** (Apr to Jul 2026): patient record and certificate system
+- **Digital Marketing Intern, Achievers IT Solutions** (2019 to 2021): SEO, analytics and WordPress
+- **MCA, Patna University**: 8.34 CGPA
+- **BCA, St. Xavier's College of Management & Technology** (2024): 8.57 CGPA
+- **Certificates**: Full Stack Development (IIT Roorkee), Technology Job Simulation (Deloitte Australia, on Forage), Digital Marketing
+
+## GitHub analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=sraj041100&amp;show_icons=true&amp;hide_border=false&amp;border_color=000000&amp;border_radius=16&amp;bg_color=FFFFFF&amp;title_color=E60012&amp;text_color=000000&amp;icon_color=E60012&amp;ring_color=E60012&amp;include_all_commits=true&amp;count_private=true" width="48%" alt="Shivam Raj's GitHub stats">
+  <img src="https://streak-stats.demolab.com/?user=sraj041100&amp;border=000000&amp;border_radius=16&amp;background=FFFFFF&amp;stroke=000000&amp;ring=E60012&amp;fire=E60012&amp;currStreakNum=000000&amp;currStreakLabel=E60012&amp;sideNums=000000&amp;sideLabels=000000&amp;dates=000000" width="48%" alt="GitHub contribution streak">
+</p>
+<p align="center">
+  <img src="assets/languages.svg" width="100%" alt="Languages used most, by number of public repositories">
+</p>
+
+## A year on GitHub
+
+<p align="center">
+  <img src="assets/contributions.svg" width="100%" alt="One bar for each of the last 52 weeks of GitHub contributions, with a red ball bouncing along them.">
+</p>
+
+## Contribution snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sraj041100/sraj041100/output/github-contribution-grid-snake.svg" width="100%" alt="A black snake eating a year of GitHub contributions">
+</p>
+
+<p align="center">
+  <a href="mailto:shivamraj041100@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's talk. Click to email shivamraj041100@gmail.com."></a>
+</p>

@@ -1,0 +1,21 @@
+{
+ "cols": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "last": [],
+ "over": null,
+ "game": 1,
+ "move": 0,
+ "score": {
+  "visitors": 0,
+  "bot": 0,
+  "draws": 0
+ },
+ "players": []
+}
