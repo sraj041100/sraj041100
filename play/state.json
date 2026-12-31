@@ -1,21 +1,26 @@
 {
  "cols": [
   "",
+  "R",
   "",
-  "",
-  "",
+  "W",
   "",
   "",
   ""
  ],
- "last": [],
+ "last": [
+  1,
+  3
+ ],
  "over": null,
  "game": 1,
- "move": 0,
+ "move": 1,
  "score": {
   "visitors": 0,
   "bot": 0,
   "draws": 0
  },
- "players": []
+ "players": [
+  "sraj041100"
+ ]
 }
