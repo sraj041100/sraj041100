@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.shivamraj.in"><img src="assets/btn-portfolio.svg" width="31%" alt="Portfolio"></a>
+  <a href="http://www.shivamraj.in"><img src="assets/btn-portfolio.svg" width="31%" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/sraj04"><img src="assets/btn-linkedin.svg" width="31%" alt="LinkedIn"></a>
   <a href="mailto:shivamraj041100@gmail.com"><img src="assets/btn-email.svg" width="31%" alt="Email"></a>
 </p>
